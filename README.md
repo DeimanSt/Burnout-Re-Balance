@@ -25,7 +25,7 @@ This project is also intended as a starting point for creating more advanced mod
 - PCSX2.
 - PNACH patch support.
   
-  ## Installation
+## Installation
 
 1. Copy the `.pnach` file to your PCSX2 `patches` folder.
 2. Name it `SLUS-21242_D224D348.pnach`.
