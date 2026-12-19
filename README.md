@@ -64,11 +64,8 @@ This table only covers those three patches. "On" means the patch applies in that
 - **60 FPS Menus** and **60 FPS Crashes & Crash Mode** are two separate options, and each one only affects the scenes in its name.
 
 ## What still doesn't work, and where I need help
-
-- An airborne wreck, or one standing on end, can still trigger "Crash Escape Under Rival" instead of taking you out.
 - Rivals sometimes drive straight into traffic when traffic checking is disabled.
-- I've tested progressive damage in Race and that's it. I'd really like to hear how it goes in Traffic Attack, Burning Lap and Eliminator, especially what happens to your wheels and paint when you respawn.
-
+  
 If you report a bug, tell me your PCSX2 version, the game mode, the track, the car and which patches you had on. If you switched modes, mention which one you played first, because that matters more than you'd think.
 
 ## What I want to do next
@@ -84,4 +81,3 @@ None of this exists without the people below. I put their work together and adde
 - **ScottyFoxes** made the [Boost Overheat mechanic](https://github.com/ScottyFoxes/Revenge-Codes/blob/main/Boost%20Overheat%20mechanic) in *Revenge-Codes*, including the temperature bar and the warning beep.
 - **SuperType1/remco** made both 60 FPS patches. You can find them in the [PCSX2 patch collection for Burnout Revenge](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21242_D224D348.pnach).
 - **26"DubRims** wrote the original code for disabling traffic checking.
-- **Deiman** (me) made Burnout Re-Balanced itself, Progressive Vehicle Damage, Fix Taken Out and the game mode conditions for traffic checking.
