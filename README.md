@@ -8,11 +8,10 @@ That's why I started Re-Balanced. I wanted to see how much of that tension I cou
 
 ## What I worked on
 
-### Getting taken out by your own takedown
+### Rival wrecks are now a hazard
 
-The first thing I wanted to bring back was that moment when you slam a rival into a wall, their wreck bounces back into your lane and you end up taking yourself out.
-
-*Revenge* already lets this happen in local multiplayer. I got it working in single player too. It's called **Fix Taken Out** in PCSX2.
+Just like in *Burnout 3: Takedown*, hitting a rival's wreck can now take you out, regardless of who caused the crash.
+This was already possible in local multiplayer, so I decided to bring it back to single player as well.
 
 ### Keeping the damage after a crash
 
