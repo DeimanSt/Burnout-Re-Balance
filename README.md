@@ -61,7 +61,7 @@ You'll need PCSX2 and the NTSC-U version of *Burnout Revenge* for PS2 (serial `S
 
 1. Open [SLUS-21242_D224D348.pnach](./SLUS-21242_D224D348.pnach) on GitHub and click **Download raw file**.
 2. Put it in your PCSX2 `patches` folder. Back up any file with the same name first.
-3. Open **Game Properties → Patches**, disable older copies of the same patches and choose the ones you want.
+3. Open **Documents → PCSX2 → Patches**, disable older copies of the same patches and choose the ones you want.
 4. Start the game without loading an old save state.
 
 If you're curious about what I changed, try a Race with just **Fix Taken Out** and **Progressive Vehicle Damage** first. Then run the same track with traffic checking disabled.
