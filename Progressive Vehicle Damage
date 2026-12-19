@@ -1,6 +1,6 @@
 [Progressive Vehicle Damage]
 author=Deiman
-description= Preserves vehicle body damage and missing panels after collisions. Works for Race, Traffic Attack, Burning Lap, and Eliminator modes.
+description=Your car keeps its dents and missing panels after you respawn. Works in Race, Traffic Attack, Burning Lap and Eliminator.
 patch=1,EE,E01A0000,extended,01C10B30
 patch=1,EE,20213E6C,extended,45010014
 patch=1,EE,202142DC,extended,0C086210
