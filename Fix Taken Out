@@ -1,0 +1,13 @@
+[Fix Taken Out]
+author=Deiman
+description= Prevents crashes when taking out rival vehicles or hitting traffic, as in Burnout Takedown, except in Traffic Attack and Crash
+patch=1,EE,D1C10B30,extended,03110003
+patch=1,EE,D1C10B30,extended,02110006
+patch=1,EE,201FA2B8,extended,00000000
+patch=1,EE,201FA2D8,extended,00000000
+patch=1,EE,D1C10B30,extended,02010003
+patch=1,EE,201FA2B8,extended,54620007
+patch=1,EE,201FA2D8,extended,14620075
+patch=1,EE,D1C10B30,extended,02010006
+patch=1,EE,201FA2B8,extended,54620007
+patch=1,EE,201FA2D8,extended,14620075
