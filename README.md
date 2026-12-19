@@ -85,8 +85,4 @@ If you're curious about what I changed, try a Race with just **Fix Taken Out** a
 
 Right now, if I turn off traffic checking, I sometimes see rivals drive straight into the back of a traffic car. They already dodge oncoming traffic pretty well, so I'd like to figure out how to get them to do the same with cars going their way.
 
-I'd also like to use what I've learned here to make mods for **Free Burn**, the Burnout Revenge PC port project.
-
 If something goes wrong, let me know which track and car you were using, your PCSX2 version and which patches you had on. If it happened after switching events, tell me which event you played first. That helps me reproduce it.
-
-— Deiman
