@@ -1,6 +1,0 @@
-gametitle=Burnout Revenge (U) (SLUS-21242)
-
-[Fix Taken Out on Rival Wrecks]
-author=Deiman
-description=Disables the 1P collision filter for wrecked rival cars
-patch=1,EE,201FA2D8,word,00000000
